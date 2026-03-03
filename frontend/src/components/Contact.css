@@ -1,0 +1,30 @@
+#contact.contact-section {
+  max-width: 600px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+#contact .contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+#contact .contact-item span {
+  margin-right: 10px;
+  font-size: 24px;
+}
+
+#contact a {
+  color: #0077ff;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
